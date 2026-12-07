@@ -586,19 +586,6 @@
       "result": "W"
     },
     {
-      "id": "stockport-7248",
-      "league": "Stockport",
-      "date": "2026-10-20T00:00:00.000Z",
-      "homeTeam": "Remnants A",
-      "awayTeam": "Macclesfield A",
-      "homeScore": 5,
-      "awayScore": 13,
-      "status": "complete",
-      "isHome": true,
-      "division": "Division 1",
-      "result": "L"
-    },
-    {
       "id": "stockport-7200",
       "league": "Stockport",
       "date": "2026-10-28T00:00:00.000Z",
@@ -872,19 +859,6 @@
       "result": null
     },
     {
-      "id": "stockport-7240",
-      "league": "Stockport",
-      "date": "2027-03-01T00:00:00.000Z",
-      "homeTeam": "Macclesfield A",
-      "awayTeam": "Remnants A",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "outstanding",
-      "isHome": false,
-      "division": "Division 1",
-      "result": null
-    },
-    {
       "id": "stockport-7245",
       "league": "Stockport",
       "date": "2027-03-02T00:00:00.000Z",
@@ -1015,5 +989,5 @@
       "result": null
     }
   ],
-  "lastUpdated": "2026-12-06T05:07:09.252Z"
+  "lastUpdated": "2026-12-07T05:32:30.128Z"
 }
