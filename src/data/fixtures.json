@@ -695,12 +695,12 @@
       "date": "2026-12-08T19:00:00.000Z",
       "homeTeam": "Remnants 'A'",
       "awayTeam": "Crosses 'A'",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "outstanding",
+      "homeScore": 14,
+      "awayScore": 4,
+      "status": "complete",
       "isHome": true,
       "division": "Hybrid Division 1",
-      "result": null
+      "result": "W"
     },
     {
       "id": "crewe-2026-12-11T19:00:00.000Z-Goostrey-'A'",
@@ -989,5 +989,5 @@
       "result": null
     }
   ],
-  "lastUpdated": "2026-12-08T09:14:23.958Z"
+  "lastUpdated": "2026-12-09T08:52:16.068Z"
 }
