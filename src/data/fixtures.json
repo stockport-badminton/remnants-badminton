@@ -708,12 +708,12 @@
       "date": "2026-12-11T19:00:00.000Z",
       "homeTeam": "Goostrey 'A'",
       "awayTeam": "Remnants 'A'",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "outstanding",
+      "homeScore": 0,
+      "awayScore": 18,
+      "status": "complete",
       "isHome": false,
       "division": "Mens(6) Division 1",
-      "result": null
+      "result": "W"
     },
     {
       "id": "crewe-2026-12-15T19:00:00.000Z-Remnants-'A'",
@@ -989,5 +989,5 @@
       "result": null
     }
   ],
-  "lastUpdated": "2026-12-11T13:01:41.044Z"
+  "lastUpdated": "2026-12-12T13:10:52.190Z"
 }
