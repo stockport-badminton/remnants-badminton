@@ -721,12 +721,12 @@
       "date": "2026-12-15T19:00:00.000Z",
       "homeTeam": "Remnants 'A'",
       "awayTeam": "Welsh R 'A'",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "outstanding",
+      "homeScore": 10,
+      "awayScore": 8,
+      "status": "complete",
       "isHome": true,
       "division": "Mens(6) Division 1",
-      "result": null
+      "result": "W"
     },
     {
       "id": "stockport-7249",
@@ -989,5 +989,5 @@
       "result": null
     }
   ],
-  "lastUpdated": "2026-12-16T10:43:30.033Z"
+  "lastUpdated": "2026-12-16T15:15:36.241Z"
 }
