@@ -669,12 +669,12 @@
       "date": "2026-11-27T19:00:00.000Z",
       "homeTeam": "Alsager 'A'",
       "awayTeam": "Remnants 'A'",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "outstanding",
+      "homeScore": 4,
+      "awayScore": 14,
+      "status": "complete",
       "isHome": false,
       "division": "Hybrid Division 1",
-      "result": null
+      "result": "W"
     },
     {
       "id": "crewe-2026-11-30T19:00:00.000Z-Welsh-R-'A'",
@@ -989,5 +989,5 @@
       "result": null
     }
   ],
-  "lastUpdated": "2026-12-21T03:25:13.855Z"
+  "lastUpdated": "2026-12-22T05:00:55.817Z"
 }
